@@ -1,12 +1,11 @@
 {
- "fullness": 88.56911049661339,
- "energy": 87.18437078345951,
- "wonder": 100,
+ "fullness": 83.24528276701211,
+ "energy": 75.4626528331132,
+ "wonder": 95.56948199748885,
  "joy": 100,
- "calm": 85.34270249109923,
- "mod": -70.90126611392495,
+ "calm": 100,
+ "mod": -73.64088253439107,
  "last": [
-  "piano",
   "eat",
   "paint",
   "shrine",
@@ -17,13 +16,18 @@
   "piano",
   "eat",
   "sleep",
-  "paint"
+  "paint",
+  "piano"
  ],
- "cur": "gallery",
- "doing": "paint",
- "status": "painting outside the gallery",
- "thought": "paints rain, but angrier.",
+ "cur": "music",
+ "doing": "piano",
+ "status": "playing piano by the music shop",
+ "thought": "makes up a tune and names it later.",
  "diary": [
+  {
+   "t": "15:26",
+   "x": "makes up a tune and names it later."
+  },
   {
    "t": "14:37",
    "x": "paints rain, but angrier."
@@ -619,10 +623,6 @@
   {
    "t": "23:55",
    "x": "studies a poster about a bird who becomes a pilot."
-  },
-  {
-   "t": "23:11",
-   "x": "watches the moon from the shrine steps."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-11-28",
- "updated": 1795876655040,
+ "updated": 1795879610908,
  "blog": [],
  "favs": [],
  "art": [],
