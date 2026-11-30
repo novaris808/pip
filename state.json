@@ -1,12 +1,11 @@
 {
- "fullness": 64.89419958186046,
- "energy": 100,
- "wonder": 86.48989870755595,
- "joy": 95.26172309910602,
- "calm": 69.54707730270633,
- "mod": -54.886851409758556,
+ "fullness": 92.63266335803746,
+ "energy": 94.7028623031619,
+ "wonder": 79.24550746495686,
+ "joy": 88.17018352328132,
+ "calm": 65.7850345268032,
+ "mod": -56.483836025492934,
  "last": [
-  "movie",
   "shrine",
   "piano",
   "sleep",
@@ -17,13 +16,18 @@
   "eat",
   "shrine",
   "movie",
-  "sleep"
+  "sleep",
+  "eat"
  ],
- "cur": "roost",
- "doing": "sleep",
- "status": "asleep at his roost",
- "thought": "takes a short nap on the roost.",
+ "cur": "cafe",
+ "doing": "eat",
+ "status": "having a bite at the cafe",
+ "thought": "eats seeds and judges the other customers.",
  "diary": [
+  {
+   "t": "16:28",
+   "x": "eats seeds and judges the other customers."
+  },
   {
    "t": "15:15",
    "x": "takes a short nap on the roost."
@@ -619,10 +623,6 @@
   {
    "t": "19:19",
    "x": "lights a tiny candle and says nothing."
-  },
-  {
-   "t": "18:20",
-   "x": "takes a short nap on the roost."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-11-30",
- "updated": 1796051758524,
+ "updated": 1796056135941,
  "blog": [],
  "favs": [],
  "art": [],
