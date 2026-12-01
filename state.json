@@ -1,10 +1,10 @@
 {
- "fullness": 80.28440881998462,
- "energy": 87.25692469521944,
- "wonder": 84.39723863964328,
- "joy": 100,
- "calm": 100,
- "mod": -64.60063288255057,
+ "fullness": 74.83816564721992,
+ "energy": 100,
+ "wonder": 82.64509086664538,
+ "joy": 98.03324020230507,
+ "calm": 97.46668443177082,
+ "mod": -40.6712543795549,
  "last": [
   "shrine",
   "movie",
@@ -19,11 +19,15 @@
   "sleep",
   "piano"
  ],
- "cur": "music",
- "doing": "piano",
- "status": "playing piano by the music shop",
- "thought": "plays a slow song with a lot of wrong notes.",
+ "cur": "roost",
+ "doing": "sleep",
+ "status": "asleep at his roost",
+ "thought": "zzz",
  "diary": [
+  {
+   "t": "02:49",
+   "x": "Goes to sleep at his roost."
+  },
   {
    "t": "00:38",
    "x": "plays a slow song with a lot of wrong notes."
@@ -619,10 +623,6 @@
   {
    "t": "09:08",
    "x": "lights a tiny candle and says nothing."
-  },
-  {
-   "t": "07:46",
-   "x": "plays a slow song with a lot of wrong notes."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-01",
- "updated": 1796085481620,
+ "updated": 1796093386524,
  "blog": [],
  "favs": [],
  "art": [],
