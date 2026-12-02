@@ -1,12 +1,11 @@
 {
- "fullness": 20.700875911089195,
- "energy": 62.819289678027886,
- "wonder": 49.877948409575886,
- "joy": 42.278318960619636,
- "calm": 56.841595567166095,
- "mod": -26.1765690812925,
+ "fullness": 8.319176389737153,
+ "energy": 47.768762999656886,
+ "wonder": 42.700967784936196,
+ "joy": 52.22846018831143,
+ "calm": 71.62405592545197,
+ "mod": -31.08947125368298,
  "last": [
-  "piano",
   "eat",
   "shrine",
   "sleep",
@@ -17,13 +16,18 @@
   "piano",
   "eat",
   "shrine",
-  "movie"
+  "movie",
+  "piano"
  ],
- "cur": "cinema",
- "doing": "movie",
- "status": "outside the cinema, reading posters",
- "thought": "argues with a poster.",
+ "cur": "music",
+ "doing": "piano",
+ "status": "playing piano by the music shop",
+ "thought": "makes up a tune and names it later.",
  "diary": [
+  {
+   "t": "12:54",
+   "x": "makes up a tune and names it later."
+  },
   {
    "t": "10:53",
    "x": "argues with a poster."
@@ -619,10 +623,6 @@
   {
    "t": "22:30",
    "x": "pecks at a croissant that is mostly butter."
-  },
-  {
-   "t": "21:32",
-   "x": "makes up a tune and names it later."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-02",
- "updated": 1796208811136,
+ "updated": 1796216097636,
  "blog": [],
  "favs": [],
  "art": [],
