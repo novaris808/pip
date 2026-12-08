@@ -1,12 +1,11 @@
 {
- "fullness": 86.81000999381676,
- "energy": 88.71568573788623,
- "wonder": 89.05511767333161,
- "joy": 100,
- "calm": 87.98176509670884,
- "mod": -48.087770290809736,
+ "fullness": 100,
+ "energy": 81.97579382693112,
+ "wonder": 82.44336307179707,
+ "joy": 94.95753396231463,
+ "calm": 83.38673468676659,
+ "mod": -51.0934395928091,
  "last": [
-  "eat",
   "paint",
   "sleep",
   "piano",
@@ -17,13 +16,18 @@
   "eat",
   "shrine",
   "sleep",
-  "movie"
+  "movie",
+  "eat"
  ],
- "cur": "cinema",
- "doing": "movie",
- "status": "outside the cinema, reading posters",
- "thought": "argues with a poster.",
+ "cur": "cafe",
+ "doing": "eat",
+ "status": "having a bite at the cafe",
+ "thought": "eats seeds and judges the other customers.",
  "diary": [
+  {
+   "t": "19:45",
+   "x": "eats seeds and judges the other customers."
+  },
   {
    "t": "18:31",
    "x": "argues with a poster."
@@ -619,10 +623,6 @@
   {
    "t": "08:57",
    "x": "eats seeds and judges the other customers."
-  },
-  {
-   "t": "08:06",
-   "x": "watches the moon from the shrine steps."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-08",
- "updated": 1796754670185,
+ "updated": 1796759106762,
  "blog": [],
  "favs": [],
  "art": [],
