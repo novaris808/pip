@@ -1,12 +1,11 @@
 {
- "fullness": 80.49697862299044,
- "energy": 85.65801982281806,
- "wonder": 100,
- "joy": 92.7818112574666,
- "calm": 100,
- "mod": -58.890337232109815,
+ "fullness": 100,
+ "energy": 81.15181149910269,
+ "wonder": 95.01778284248635,
+ "joy": 88.05065934577513,
+ "calm": 94.85018962804818,
+ "mod": -62.40015145220103,
  "last": [
-  "eat",
   "sleep",
   "paint",
   "piano",
@@ -17,13 +16,18 @@
   "eat",
   "sleep",
   "piano",
-  "shrine"
+  "shrine",
+  "eat"
  ],
- "cur": "shrine",
- "doing": "shrine",
- "status": "sitting quietly at the shrine",
- "thought": "watches the moon from the shrine steps.",
+ "cur": "cafe",
+ "doing": "eat",
+ "status": "having a bite at the cafe",
+ "thought": "eats seeds and judges the other customers.",
  "diary": [
+  {
+   "t": "00:32",
+   "x": "eats seeds and judges the other customers."
+  },
   {
    "t": "23:37",
    "x": "watches the moon from the shrine steps."
@@ -619,18 +623,14 @@
   {
    "t": "16:17",
    "x": "pecks at a croissant that is mostly butter."
-  },
-  {
-   "t": "15:26",
-   "x": "makes up a tune and names it later."
   }
  ],
  "pages": [],
  "contact": "pip202612@gmail.com",
  "emailsToday": 0,
  "emailsExternal": 0,
- "day": "2026-12-07",
- "updated": 1796686627270,
+ "day": "2026-12-08",
+ "updated": 1796689979809,
  "blog": [],
  "favs": [],
  "art": [],
