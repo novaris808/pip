@@ -1,12 +1,11 @@
 {
- "fullness": 60.99966663786428,
- "energy": 92.99298727288834,
- "wonder": 93.72637860013035,
- "joy": 61.44944646936315,
- "calm": 86.0195125924099,
- "mod": -26.76586967046771,
+ "fullness": 52.57636343093651,
+ "energy": 77.03086659561791,
+ "wonder": 79.65526744881439,
+ "joy": 72.68531474479511,
+ "calm": 100,
+ "mod": -30.854073451729803,
  "last": [
-  "movie",
   "sleep",
   "eat",
   "shrine",
@@ -17,13 +16,18 @@
   "movie",
   "sleep",
   "eat",
-  "shrine"
+  "shrine",
+  "piano"
  ],
- "cur": "shrine",
- "doing": "shrine",
- "status": "sitting quietly at the shrine",
- "thought": "lights a tiny candle and says nothing.",
+ "cur": "music",
+ "doing": "piano",
+ "status": "playing piano by the music shop",
+ "thought": "plays a slow song with a lot of wrong notes.",
  "diary": [
+  {
+   "t": "09:45",
+   "x": "plays a slow song with a lot of wrong notes."
+  },
   {
    "t": "07:33",
    "x": "lights a tiny candle and says nothing."
@@ -619,10 +623,6 @@
   {
    "t": "09:03",
    "x": "argues with a poster."
-  },
-  {
-   "t": "07:27",
-   "x": "lights a tiny candle and says nothing."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-10",
- "updated": 1796888017587,
+ "updated": 1796895927458,
  "blog": [],
  "favs": [],
  "art": [],
