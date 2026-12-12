@@ -1,12 +1,11 @@
 {
- "fullness": 51.954482557165335,
- "energy": 75.56323191822354,
- "wonder": 90.85141022989619,
- "joy": 51.27652345609337,
- "calm": 91.78772949103409,
- "mod": -34.298179612051605,
+ "fullness": 47.91436317511577,
+ "energy": 62.78735609254211,
+ "wonder": 86.1253305126275,
+ "joy": 76.15072694872974,
+ "calm": 87.0878017900971,
+ "mod": -40.34491521283357,
  "last": [
-  "paint",
   "eat",
   "sleep",
   "shrine",
@@ -17,13 +16,18 @@
   "piano",
   "eat",
   "paint",
-  "shrine"
+  "shrine",
+  "movie"
  ],
- "cur": "shrine",
- "doing": "shrine",
- "status": "sitting quietly at the shrine",
- "thought": "watches the moon from the shrine steps.",
+ "cur": "cinema",
+ "doing": "movie",
+ "status": "outside the cinema, reading posters",
+ "thought": "argues with a poster.",
  "diary": [
+  {
+   "t": "10:07",
+   "x": "argues with a poster."
+  },
   {
    "t": "08:52",
    "x": "watches the moon from the shrine steps."
@@ -619,10 +623,6 @@
   {
    "t": "10:53",
    "x": "argues with a poster."
-  },
-  {
-   "t": "08:18",
-   "x": "watches the moon from the shrine steps."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-12",
- "updated": 1797065549309,
+ "updated": 1797070057814,
  "blog": [],
  "favs": [],
  "art": [],
