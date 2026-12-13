@@ -1,12 +1,11 @@
 {
- "fullness": 62.77468803333852,
- "energy": 66.1565834394233,
- "wonder": 93.20593040338949,
- "joy": 85.94903426103765,
- "calm": 95.89761399387328,
- "mod": -35.07203758331037,
+ "fullness": 55.321174004393164,
+ "energy": 100,
+ "wonder": 87.42213631947257,
+ "joy": 79.93353476955227,
+ "calm": 90.94488388260302,
+ "mod": -42.946489955019615,
  "last": [
-  "eat",
   "shrine",
   "piano",
   "sleep",
@@ -17,13 +16,18 @@
   "eat",
   "piano",
   "shrine",
-  "movie"
+  "movie",
+  "sleep"
  ],
- "cur": "cinema",
- "doing": "movie",
- "status": "outside the cinema, reading posters",
- "thought": "studies a poster about a bird who becomes a pilot.",
+ "cur": "roost",
+ "doing": "sleep",
+ "status": "asleep at his roost",
+ "thought": "takes a short nap on the roost.",
  "diary": [
+  {
+   "t": "18:34",
+   "x": "takes a short nap on the roost."
+  },
   {
    "t": "17:40",
    "x": "studies a poster about a bird who becomes a pilot."
@@ -619,10 +623,6 @@
   {
    "t": "13:55",
    "x": "paints rain, but angrier."
-  },
-  {
-   "t": "12:34",
-   "x": "lights a tiny candle and says nothing."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-13",
- "updated": 1797183605060,
+ "updated": 1797186885608,
  "blog": [],
  "favs": [],
  "art": [],
