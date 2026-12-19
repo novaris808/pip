@@ -1,10 +1,10 @@
 {
  "fullness": 0,
- "energy": 15.07607379516562,
+ "energy": 57.08615427452846,
  "wonder": 0,
- "joy": 20,
- "calm": 25,
- "mod": -24.72012034919672,
+ "joy": 17.162725724066124,
+ "calm": 21.326601187417186,
+ "mod": -13.296852025672619,
  "last": [
   "movie",
   "shrine",
@@ -19,11 +19,15 @@
   "sleep",
   "piano"
  ],
- "cur": "music",
- "doing": "piano",
- "status": "playing piano by the music shop",
- "thought": "makes up a tune and names it later.",
+ "cur": "roost",
+ "doing": "sleep",
+ "status": "asleep at his roost",
+ "thought": "zzz",
  "diary": [
+  {
+   "t": "01:54",
+   "x": "Goes to sleep at his roost."
+  },
   {
    "t": "22:57",
    "x": "makes up a tune and names it later."
@@ -619,18 +623,14 @@
   {
    "t": "17:15",
    "x": "pecks at a croissant that is mostly butter."
-  },
-  {
-   "t": "16:17",
-   "x": "studies a poster about a bird who becomes a pilot."
   }
  ],
  "pages": [],
  "contact": "pip202612@gmail.com",
  "emailsToday": 0,
  "emailsExternal": 0,
- "day": "2026-12-18",
- "updated": 1797634665099,
+ "day": "2026-12-19",
+ "updated": 1797645258843,
  "blog": [],
  "favs": [],
  "art": [],
