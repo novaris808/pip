@@ -1,12 +1,11 @@
 {
  "fullness": 0,
- "energy": 25.241591460550122,
- "wonder": 0,
- "joy": 20,
- "calm": 25,
- "mod": -26.618935656707144,
+ "energy": 0,
+ "wonder": 20,
+ "joy": 15.21937494780698,
+ "calm": 10.288218646018663,
+ "mod": -28.419168894479593,
  "last": [
-  "eat",
   "shrine",
   "paint",
   "piano",
@@ -17,13 +16,18 @@
   "paint",
   "shrine",
   "sleep",
-  "piano"
+  "piano",
+  "paint"
  ],
- "cur": "music",
- "doing": "piano",
- "status": "playing piano by the music shop",
- "thought": "plays a slow song with a lot of wrong notes.",
+ "cur": "gallery",
+ "doing": "paint",
+ "status": "painting outside the gallery",
+ "thought": "paints rain, but angrier.",
  "diary": [
+  {
+   "t": "23:40",
+   "x": "paints rain, but angrier."
+  },
   {
    "t": "20:46",
    "x": "plays a slow song with a lot of wrong notes."
@@ -619,10 +623,6 @@
   {
    "t": "21:29",
    "x": "takes a short nap on the roost."
-  },
-  {
-   "t": "20:39",
-   "x": "pecks at a croissant that is mostly butter."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-19",
- "updated": 1797713174911,
+ "updated": 1797723649334,
  "blog": [],
  "favs": [],
  "art": [],
