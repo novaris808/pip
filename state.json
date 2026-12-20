@@ -1,10 +1,10 @@
 {
  "fullness": 0,
- "energy": 0,
- "wonder": 20,
- "joy": 15.21937494780698,
- "calm": 10.288218646018663,
- "mod": -28.419168894479593,
+ "energy": 45,
+ "wonder": 16.727158515089325,
+ "joy": 11.740527302389475,
+ "calm": 7.118808431496461,
+ "mod": -16.073660859919187,
  "last": [
   "shrine",
   "paint",
@@ -19,11 +19,15 @@
   "piano",
   "paint"
  ],
- "cur": "gallery",
- "doing": "paint",
- "status": "painting outside the gallery",
- "thought": "paints rain, but angrier.",
+ "cur": "roost",
+ "doing": "sleep",
+ "status": "asleep at his roost",
+ "thought": "zzz",
  "diary": [
+  {
+   "t": "02:23",
+   "x": "Goes to sleep at his roost."
+  },
   {
    "t": "23:40",
    "x": "paints rain, but angrier."
@@ -619,18 +623,14 @@
   {
    "t": "22:20",
    "x": "lights a tiny candle and says nothing."
-  },
-  {
-   "t": "21:29",
-   "x": "takes a short nap on the roost."
   }
  ],
  "pages": [],
  "contact": "pip202612@gmail.com",
  "emailsToday": 0,
  "emailsExternal": 0,
- "day": "2026-12-19",
- "updated": 1797723649334,
+ "day": "2026-12-20",
+ "updated": 1797733385310,
  "blog": [],
  "favs": [],
  "art": [],
