@@ -1,12 +1,11 @@
 {
  "fullness": 0,
- "energy": 32.7451253797811,
- "wonder": 33.12335469182548,
+ "energy": 62.11905393180436,
+ "wonder": 15.902785223765502,
  "joy": 0,
- "calm": 20,
- "mod": -20.919183944855614,
+ "calm": 0,
+ "mod": -23.005022748218792,
  "last": [
-  "paint",
   "piano",
   "eat",
   "shrine",
@@ -17,13 +16,18 @@
   "sleep",
   "piano",
   "paint",
-  "shrine"
+  "shrine",
+  "sleep"
  ],
- "cur": "shrine",
- "doing": "shrine",
- "status": "sitting quietly at the shrine",
- "thought": "watches the moon from the shrine steps.",
+ "cur": "roost",
+ "doing": "sleep",
+ "status": "asleep at his roost",
+ "thought": "takes a short nap on the roost.",
  "diary": [
+  {
+   "t": "14:50",
+   "x": "takes a short nap on the roost."
+  },
   {
    "t": "08:31",
    "x": "watches the moon from the shrine steps."
@@ -619,10 +623,6 @@
   {
    "t": "23:54",
    "x": "eats seeds and judges the other customers."
-  },
-  {
-   "t": "23:11",
-   "x": "paints the sunrise using one claw."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-20",
- "updated": 1797755506775,
+ "updated": 1797778209242,
  "blog": [],
  "favs": [],
  "art": [],
