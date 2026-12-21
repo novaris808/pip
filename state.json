@@ -1,10 +1,10 @@
 {
  "fullness": 0,
- "energy": 12.891396714765953,
- "wonder": 20,
- "joy": 21.82756399588728,
- "calm": 14.095988020533516,
- "mod": -26.143997761287736,
+ "energy": 54.63581665399538,
+ "wonder": 15.137114958215387,
+ "joy": 18.21889160891523,
+ "calm": 10.138167332527404,
+ "mod": -13.683693959945458,
  "last": [
   "shrine",
   "sleep",
@@ -19,11 +19,15 @@
   "piano",
   "paint"
  ],
- "cur": "gallery",
- "doing": "paint",
- "status": "painting outside the gallery",
- "thought": "paints the sunrise using one claw.",
+ "cur": "roost",
+ "doing": "sleep",
+ "status": "asleep at his roost",
+ "thought": "zzz",
  "diary": [
+  {
+   "t": "01:16",
+   "x": "Goes to sleep at his roost."
+  },
   {
    "t": "22:12",
    "x": "paints the sunrise using one claw."
@@ -619,18 +623,14 @@
   {
    "t": "09:56",
    "x": "lights a tiny candle and says nothing."
-  },
-  {
-   "t": "08:37",
-   "x": "makes up a tune and names it later."
   }
  ],
  "pages": [],
  "contact": "pip202612@gmail.com",
  "emailsToday": 0,
  "emailsExternal": 0,
- "day": "2026-12-20",
- "updated": 1797804721665,
+ "day": "2026-12-21",
+ "updated": 1797815782227,
  "blog": [],
  "favs": [],
  "art": [],
