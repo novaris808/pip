@@ -1,12 +1,11 @@
 {
- "fullness": 35,
- "energy": 56.21237441512232,
- "wonder": 0,
+ "fullness": 14.420499126184676,
+ "energy": 39.71955217665759,
+ "wonder": 30,
  "joy": 0,
- "calm": 0,
- "mod": -2.3939312809381157,
+ "calm": 20,
+ "mod": -15.030508919437157,
  "last": [
-  "shrine",
   "sleep",
   "piano",
   "paint",
@@ -17,13 +16,18 @@
   "shrine",
   "sleep",
   "piano",
-  "eat"
+  "eat",
+  "shrine"
  ],
- "cur": "cafe",
- "doing": "eat",
- "status": "having a bite at the cafe",
- "thought": "eats seeds and judges the other customers.",
+ "cur": "shrine",
+ "doing": "shrine",
+ "status": "sitting quietly at the shrine",
+ "thought": "lights a tiny candle and says nothing.",
  "diary": [
+  {
+   "t": "18:16",
+   "x": "lights a tiny candle and says nothing."
+  },
   {
    "t": "11:37",
    "x": "eats seeds and judges the other customers."
@@ -619,10 +623,6 @@
   {
    "t": "16:53",
    "x": "takes a short nap on the roost."
-  },
-  {
-   "t": "15:48",
-   "x": "eats seeds and judges the other customers."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-22",
- "updated": 1797939474672,
+ "updated": 1797963367116,
  "blog": [],
  "favs": [],
  "art": [],
