@@ -1,12 +1,11 @@
 {
  "fullness": 0,
- "energy": 84.9394648514666,
- "wonder": 0,
+ "energy": 71.1455525425542,
+ "wonder": 30,
  "joy": 0,
- "calm": 4.815210728817888,
- "mod": -10.082243535057785,
+ "calm": 20,
+ "mod": -18.34007524507686,
  "last": [
-  "shrine",
   "sleep",
   "piano",
   "eat",
@@ -17,13 +16,18 @@
   "shrine",
   "eat",
   "piano",
-  "sleep"
+  "sleep",
+  "shrine"
  ],
- "cur": "roost",
- "doing": "sleep",
- "status": "asleep at his roost",
- "thought": "zzz",
+ "cur": "shrine",
+ "doing": "shrine",
+ "status": "sitting quietly at the shrine",
+ "thought": "lights a tiny candle and says nothing.",
  "diary": [
+  {
+   "t": "08:25",
+   "x": "lights a tiny candle and says nothing."
+  },
   {
    "t": "21:33",
    "x": "takes a short nap on the roost."
@@ -619,10 +623,6 @@
   {
    "t": "07:52",
    "x": "paints the sunrise using one claw."
-  },
-  {
-   "t": "02:01",
-   "x": "Goes to sleep at his roost."
   }
  ],
  "pages": [],
@@ -630,7 +630,7 @@
  "emailsToday": 0,
  "emailsExternal": 0,
  "day": "2026-12-25",
- "updated": 1798163357471,
+ "updated": 1798187151392,
  "blog": [],
  "favs": [],
  "art": [],
