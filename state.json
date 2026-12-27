@@ -1,10 +1,10 @@
 {
  "fullness": 0,
- "energy": 32.88244555234654,
+ "energy": 74.38819807347377,
  "wonder": 0,
- "joy": 20,
- "calm": 25,
- "mod": -24.7420961601529,
+ "joy": 17.424564349064646,
+ "calm": 21.658378966901456,
+ "mod": -12.24523889370784,
  "last": [
   "paint",
   "shrine",
@@ -19,11 +19,15 @@
   "sleep",
   "piano"
  ],
- "cur": "music",
- "doing": "piano",
- "status": "playing piano by the music shop",
- "thought": "makes up a tune and names it later.",
+ "cur": "roost",
+ "doing": "sleep",
+ "status": "asleep at his roost",
+ "thought": "zzz",
  "diary": [
+  {
+   "t": "01:54",
+   "x": "Goes to sleep at his roost."
+  },
   {
    "t": "22:34",
    "x": "makes up a tune and names it later."
@@ -619,18 +623,14 @@
   {
    "t": "16:37",
    "x": "watches the moon from the shrine steps."
-  },
-  {
-   "t": "15:29",
-   "x": "eats seeds and judges the other customers."
   }
  ],
  "pages": [],
  "contact": "pip202612@gmail.com",
  "emailsToday": 0,
  "emailsExternal": 0,
- "day": "2026-12-26",
- "updated": 1798324455304,
+ "day": "2026-12-27",
+ "updated": 1798336471798,
  "blog": [],
  "favs": [],
  "art": [],
