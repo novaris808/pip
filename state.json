@@ -1,12 +1,11 @@
 {
  "fullness": 0,
- "energy": 3.9284298519402583,
- "wonder": 3.6198377691809718,
- "joy": 21.33231740005446,
- "calm": 25,
- "mod": -21.894278208690157,
+ "energy": 45,
+ "wonder": 0,
+ "joy": 4.102121019870715,
+ "calm": 8.737019141034764,
+ "mod": -23.42476885545865,
  "last": [
-  "paint",
   "shrine",
   "eat",
   "piano",
@@ -17,13 +16,18 @@
   "eat",
   "shrine",
   "paint",
-  "piano"
+  "piano",
+  "sleep"
  ],
- "cur": "music",
- "doing": "piano",
- "status": "playing piano by the music shop",
- "thought": "makes up a tune and names it later.",
+ "cur": "roost",
+ "doing": "sleep",
+ "status": "asleep at his roost",
+ "thought": "takes a short nap on the roost.",
  "diary": [
+  {
+   "t": "00:14",
+   "x": "takes a short nap on the roost."
+  },
   {
    "t": "18:44",
    "x": "makes up a tune and names it later."
@@ -619,18 +623,14 @@
   {
    "t": "00:16",
    "x": "eats seeds and judges the other customers."
-  },
-  {
-   "t": "23:00",
-   "x": "takes a short nap on the roost."
   }
  ],
  "pages": [],
  "contact": "pip202612@gmail.com",
  "emailsToday": 0,
  "emailsExternal": 0,
- "day": "2027-01-01",
- "updated": 1798829074175,
+ "day": "2027-01-02",
+ "updated": 1798848880927,
  "blog": [],
  "favs": [],
  "art": [],
